@@ -1,0 +1,15 @@
+{
+  "name": "neverrun-iphone-helper",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test test/*.test.cjs"
+  },
+  "dependencies": {
+    "crypto-js": "4.2.0"
+  },
+  "devDependencies": {
+    "terser": "5.44.1"
+  }
+}
